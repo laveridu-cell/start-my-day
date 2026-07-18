@@ -3,7 +3,7 @@
 **Clean My PC** is a simple Windows batch script that removes temporary files and empties the Recycle Bin — all with one click.
 
 > 🗑️ Cleans system junk safely  
-> ⚡ Lightweight — ~2 KB  
+> ⚡ Lightweight — ~1 KB  
 > 💻 Works on Windows 10 / 11
 
 ---
